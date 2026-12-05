@@ -18,7 +18,9 @@ On the card's first start the console asks three things, in this order.
 
 1. **The terms of use.** They open by themselves, page by page. Read them and tap **I AGREE** on the last page. Until
    you do, the console does not connect to a press (**DECLINE** leaves them for now; **PRESS** shows them again). The
-   same text is in [Terms of use](../../TERMS.md), and on the console under **ABOUT**, **TERMS OF USE**.
+   same text is in [Terms of use](../../TERMS.md), and on the console under **ABOUT**, **TERMS OF USE**. When an
+   update changes the terms, the console shows them again and asks for **I AGREE** before it next connects to the
+   press (a press already connected is never interrupted).
 2. **Wi-Fi** ("Welcome · 1 of 2"). Set up Wi-Fi now, or tap **SKIP**. Wi-Fi is needed to activate a license, not for
    the trial.
 3. **License** ("Welcome · 2 of 2"). If this Raspberry Pi was licensed before (you wrote a new card for it), the
@@ -61,6 +63,9 @@ When it succeeds, the **LICENSE** page shows **Licensed** and the license's last
 - While it is online, a licensed console checks in with the license server from time to time. **CHECK NOW** checks
   at once.
 - **The license number is never stored on the console.** Its logs show at most the last four symbols.
+- Lost your license code? **EMAIL MY CODE** (on cards from 0.4.0b4) asks the license server to email it to the
+  address KHC has on file for your license — the code itself never appears on the console. No email on file, or an
+  older card? Use the "forgot my license code" page on khcprecision.com, or write to shane@khcprecision.com.
 
 ## Activating with your phone
 

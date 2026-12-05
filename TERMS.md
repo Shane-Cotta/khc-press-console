@@ -1,6 +1,6 @@
 # Terms of use
 
-Version 2026-10-05
+Version 2026-12-03
 
 These terms are an agreement between you and KHC Precision LLC, the maker of KHC Press Console ("we", "us"). They apply to KHC Press Console: the console app, the SD card images, the app update packages, the KHC patch definitions and the other files published on its releases page (together, "the software").
 
@@ -92,7 +92,7 @@ The SD card image is built on Raspberry Pi OS (Debian) and includes third-party 
 
 The console works offline. With a network it sets its clock from internet time servers, and it contacts:
 - **our license server**: to activate a license (the license number, a one-way code made from the Raspberry Pi's serial number, never the serial itself, the app version and a random key the console made); to get its seat back after the card is re-flashed or a phone has paired it (that code, that key and the console's pairing code); and, while licensed, to check in (the seat, that code and a secret key our server gave the console) by itself at most once an hour, or when you tap CHECK NOW. The phone page at khcprecision.com/activate sends the license number and the pairing code, and the pairing is kept for 24 hours. The server keeps your seat record (that code and its activation and end dates) for as long as the license exists, the customer name and notes we record when you buy, and a log of requests (the seat, the start of that code, the license's last four characters, the app version and a one-way code of the internet address) for up to 2 years. Raw internet addresses and serial numbers are never stored;
-- **our diagnostics service**, only when you send a DIAGNOSTIC UPLOAD: the company, first name and description you type, that one-way code, a summary of the console and the press, and the console's logs, with Wi-Fi network names, license details, PINs and passwords removed. The description and the summary are published as an issue on the public GitHub page of KHC Press Console (for a console without an active license, only after we review it); the company and the name never are. We keep the report for 2 years and the logs privately for 180 days;
+- **our diagnostics service**, only when you send a DIAGNOSTIC UPLOAD: the company, first name and description you type, that one-way code, a summary of the console and the press, and the console's logs, with Wi-Fi network names, license details, PINs and passwords removed. A DIAGNOSTIC UPLOAD also sends a copy of the press firmware backup the console keeps, but only if you switch that on for that report; it is stored privately with the logs for 180 days and never published. The description and the summary are published as an issue on the public GitHub page of KHC Press Console (for a console without an active license, only after we review it); the company and the name never are. We keep the report for 2 years and the logs privately for 180 days;
 - **GitHub**, when you check for or download an update.
 
 Our servers run on Amazon Web Services. The console's logs otherwise stay on the console, unless you save them to a USB stick yourself (SAVE LOGS). Our privacy policy at khcprecision.com/privacy explains what we keep and how to ask us to delete it.

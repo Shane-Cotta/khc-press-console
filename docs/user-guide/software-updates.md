@@ -155,7 +155,7 @@ SHA-256 with the release's `SHA256SUMS.txt` before you tap it.
 - **Software updates carry no press firmware,** and no release carries a firmware image. Updating the console, or
   going back to an older version, never changes the firmware on your press. Only the [FIRMWARE](firmware.md) screen
   does that.
-- The KHC primer-learn patch is made on the console, from a backup of your press's own firmware
+- The KHC patch (firmware 200) is made on the console, from a backup of your press's own firmware
   ([Firmware](firmware.md)).
 - Your firmware backups are kept with the console's settings and survive software updates.
 - A console whose card was written with 0.3.0b3 or earlier may still hold firmware images from that card. They are

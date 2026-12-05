@@ -14,7 +14,7 @@
 | 8 | [Foot pedal](foot-pedal.md) | Learning a USB foot pedal and arming it for SINGLE CYCLE |
 | 9 | [Console settings](console-settings.md) | Touch screen, rotation, sound, the settings file, SAVE LOGS |
 | 10 | [Console ports](console-ports.md) | Which sensor plugs into which port of the press console |
-| 11 | [Press firmware](firmware.md) | Backups, the KHC primer-learn patch, flashing, recovery, DO NOT OPERATE |
+| 11 | [Press firmware](firmware.md) | Backups, the KHC patch (firmware 200), flashing, recovery, DO NOT OPERATE |
 | 12 | [Software updates and Wi-Fi](software-updates.md) | Wi-Fi, checking for updates, installing, going back, USB sticks |
 | 13 | [The trial and your license](license.md) | The 10-day trial, activating a license, seats |
 | 14 | [Troubleshooting](troubleshooting.md) | Symptoms, causes and fixes; how to ask for help |

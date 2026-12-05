@@ -75,6 +75,7 @@ Do it before you continue. When in doubt, switch the press off, clear it by hand
 | **Press** | A message from the press itself, shown as it is. |
 | **Run ended** | The press finished the cycle and is at home. |
 | **Stopping at end of cycle** | A counter on the Monitors tab reached its stop level. |
+| **Power supply too weak** | The Raspberry Pi reported under-voltage. Use the official Raspberry Pi power supply for your model (Pi 5: 27 W, 5 V 5 A; Pi 4: 15 W, 5.1 V 3 A). Shown once each time the console starts. |
 | **Firmware available** | A newer KHC firmware is available for this press ([Press firmware](firmware.md#firmware-available)). |
 | **Not now** | What you tapped cannot be done at the moment; the alert says why ([below](#not-now)). |
 

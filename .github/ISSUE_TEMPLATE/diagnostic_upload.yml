@@ -68,5 +68,6 @@ body:
       description: |
         Filled in by the diagnostics service: the versions (app, card, base), the press (model, firmware, motor, link,
         calibrated), the licence state (never a number), the last errors with their code locations (no messages) and
-        the last alert titles. The logs bundle is stored privately under the ticket number and is never attached here.
+        the last alert titles. The logs bundle is stored privately under the ticket number and is never attached here;
+        neither is the press firmware backup, which the console sends with the logs only if its check box was ticked.
       render: text

@@ -17,13 +17,14 @@ Mark 7's drives for the Dillon 650/750 (PRO, X) and 1050/1100 (PRO, X, LTE). Wha
 
 It is a **BETA** for real machinery. It was built with safety first (STOP on every screen, CRITICAL alerts with a
 controller reset, RUN only after calibration, interlocks active at every connection) and tested mostly against press
-simulators, including Mark 7's real firmware, and used on a real Apex 10 Evolution and a real Revolution. Nothing is
-validated yet: the KHC primer-learn patch is still under test, and the 650/750 and 1050/1100 have not been run with
-it at all. Treat every session as a test, and read [Safety](../../SAFETY.md).
+simulators, and used on a real Apex 10 Evolution and a real Revolution. Only the
+older KHC primer-learn builds (Evo FW 20, Revo FW 31) have been verified on a press: the KHC patch (firmware 200) has
+not run on a press, and the 650/750 and 1050/1100 have not been run with it at all. Treat every session as a test,
+and read [Safety](../../SAFETY.md).
 
 ### Do I have to change my press firmware?
 
-No. It works with the firmware your press shipped with. The KHC primer-learn patch is optional
+No. It works with the firmware your press shipped with. The KHC patch (firmware 200) is optional
 ([Press firmware](firmware.md)).
 
 ### Can I go back to Mark 7's tablet?

@@ -29,8 +29,8 @@ port's device is called "Tablet": with KHC Press Console that is the Raspberry P
 > - **Plug in the decap sensor (DecapSense™) before the console connects:** the press looks for it only when it
 >   starts, and every connection restarts it.
 > - **On a 1050/1100, port 2 is the swage sensor:** never connect a DIY Primer Orientation sensor there.
-> - No manual gives a pinout of the ports (the pins the screen shows are inferred). Do not wire anything of your own
->   to them without checking with a meter.
+> - No manual gives a pinout of the ports, so treat the pins the screen shows as unconfirmed. Do not wire anything
+>   of your own to them without checking with a meter.
 > - **Never plug anything into the USB-A port except the ClearPath motor's cable.**
 
 ## Evo (Mark 7 Apex 10 Evolution)

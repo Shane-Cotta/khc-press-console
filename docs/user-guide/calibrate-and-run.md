@@ -59,8 +59,8 @@ calibration (the guard open, the press busy or blocked), the **Calibration faile
 locked.
 
 **Primer Orientation** (Evo and Revo models): the press learns this sensor during the calibration. With Mark 7's
-firmware it is learned only when the calibration sees the sensor change state; the KHC primer-learn patch learns it at
-every calibration ([The KHC primer-learn patch](firmware.md#the-khc-primer-learn-patch-the-primer-orientation-fix)).
+firmware it is learned only when the calibration sees the sensor change state; the KHC patch (firmware 200) learns it
+at every calibration ([The Primer Orientation fix](firmware.md#the-khc-primer-learn-patch-the-primer-orientation-fix)).
 
 ## RUN, END CYCLE and SINGLE
 
@@ -77,7 +77,7 @@ reaches its stop level ([Monitors](press-tabs.md#monitors)).
 
 If the press does not answer RUN, SINGLE or END CYCLE within about a second, the console resets the press controller
 and shows the CRITICAL alert **PRESS NOT ANSWERING**: switch off the press console's power. (When its motor reports a
-fault as a cycle starts, the press firmware can step the motor without answering anything; the reset is how the
+fault as a cycle starts, the press can step the motor without answering anything; the reset is how the
 console stops that.)
 
 ## NEUTRAL

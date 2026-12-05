@@ -17,10 +17,10 @@ Online manual: https://shane-cotta.github.io/khc-press-console/
 > **Keep the press console's power switch within reach at all times. It is the press's only hard stop.**
 
 > [!IMPORTANT]
-> **Status of this BETA.** KHC Press Console has been tested against press simulators, including the real press
-> firmware running in a microcontroller simulator, and has been used on a real **Apex 10 Evolution** and a real
-> **Revolution** (connect, calibrate, run, firmware backup and flash). **Nothing is validated yet:** the KHC
-> primer-learn patch is still under test, and the 650/750 and 1050/1100 have not been run with the console at all.
+> **Status of this BETA.** KHC Press Console has been tested against press simulators and has been used on a real
+> **Apex 10 Evolution** and a real **Revolution** (connect, calibrate, run, firmware backup and flash). Only the older KHC primer-learn builds (Evo
+> FW 20, Revo FW 31) have been verified on a press: the KHC patch (firmware 200) has not run on a press, and the
+> 650/750 and 1050/1100 have not been run with the console at all.
 > Treat every session as a test. See [what has not been verified yet](SAFETY.md#not-yet-verified-on-real-hardware).
 
 Mark 7, Apex 10, Evolution and Revolution are trademarks of Lyman Products Corporation, and Dillon is a trademark of
@@ -37,7 +37,7 @@ Dillon Precision Products. KHC Precision is not affiliated with either company. 
 - **Remote Stop, the Machine Guard and Index torque (TorqueSense™) are switched on** every time the console connects,
   whatever they were before.
 - **Looks after the press firmware:** it backs up your press's own firmware before every flash, can make the KHC
-  primer-learn patch for the Evo and the Revo from that backup, and puts the backup back when you ask. Every image is
+  patch (firmware 200) for your press from that backup, and puts the backup back when you ask. Every image is
   checked against your press model, and every page is read back after it is written.
 - **Updates itself,** up or down, over Wi-Fi, Ethernet or a USB stick. It tells you when an update is available but
   never installs one by itself, and it goes back to the previous version by itself if a new one does not start
@@ -51,16 +51,17 @@ The console works with the press firmware as Mark 7 shipped it. You do not have 
 
 | Press | Firmware it reports | Status |
 |---|---|---|
-| **Evo**: the Mark 7 Apex 10 Evolution | Evo FW 19 (Mark 7's), or Evo FW 20 (the optional KHC patch) | The main target. Used on a real press; the KHC patch is still under test. |
-| **Revo**: the Mark 7 Revolution | Revo FW 30 (Mark 7's), or Revo FW 31 (the optional KHC patch) | Same code base as the Evo. Used on a real press; the KHC patch is still under test. |
-| **650/750 PRO**: Mark 7's drive for the Dillon 650 / 750 | 650/750 PRO FW 43 | **Untested.** Built from Mark 7's manual and firmware. |
+| **Evo**: the Mark 7 Apex 10 Evolution | Evo FW 19 (Mark 7's), Evo FW 20 (the older KHC primer-learn build) or firmware 200 (the optional KHC patch) | The main target. Used on a real press; FW 20 verified on a press; the KHC patch (firmware 200) is still under test. |
+| **Revo**: the Mark 7 Revolution | Revo FW 30 (Mark 7's), Revo FW 31 (the older KHC primer-learn build) or firmware 200 (the optional KHC patch) | Works like the Evo. Used on a real press; FW 31 verified on a press; the KHC patch (firmware 200) is still under test. |
+| **650/750 PRO**: Mark 7's drive for the Dillon 650 / 750 | 650/750 PRO FW 43 | **Untested.** |
 | **1050/1100 PRO**: Mark 7's drive for the Dillon 1050 / 1100 | 1050/1100 PRO FW 48 | **Untested.** |
 | **1050/1100 X** | 1050/1100 X FW 53 | **Untested.** |
 | 650/750 X, 1050/1100 LTE | as reported | **Untested.** The screens are there. |
 | Evo PRO, Revo Dual / Evo Dual, GAP PRO | as reported | **Untested.** The screens are there. |
 
 A press whose firmware the console does not recognise gets a **STOP-only** screen: STOP works, nothing else does.
-The KHC primer-learn patch (a Primer Orientation fix) exists for the Evo and the Revo only. See
+The KHC patch (firmware 200) exists for the Evo, the Revo, the 650/750 PRO, the 1050/1100 PRO and the 1050/1100 X:
+a decap sensor fix on all five, and a Primer Orientation fix on the Evo and the Revo. See
 [Firmware](docs/user-guide/firmware.md).
 
 ## What you need
@@ -142,7 +143,7 @@ The full walk-through: [Getting started](docs/user-guide/getting-started.md).
 | [The press tabs](docs/user-guide/press-tabs.md) | Control, Monitors, Sensors, Setup and Settings, per press model |
 | [Sensors and interlocks](docs/user-guide/sensors-and-interlocks.md) | Active and bypassed, Remote Stop, Machine Guard, index torque, Primer Orientation |
 | [Alerts](docs/user-guide/alerts.md) | Normal alerts, stop alerts and CRITICAL alerts, and what to do |
-| [Firmware](docs/user-guide/firmware.md) | The firmware backup, the KHC primer-learn patch, restoring, DO NOT OPERATE |
+| [Firmware](docs/user-guide/firmware.md) | The firmware backup, the KHC patch (firmware 200), restoring, DO NOT OPERATE |
 | [Software updates and Wi-Fi](docs/user-guide/software-updates.md) | Wi-Fi, the update badge, installing, going back, USB sticks, pre-releases |
 | [The trial and your license](docs/user-guide/license.md) | The 10-day trial, activating on the console or with your phone, seats |
 | [Console settings](docs/user-guide/console-settings.md) | Touch calibration, rotation, sounds, settings export and import |

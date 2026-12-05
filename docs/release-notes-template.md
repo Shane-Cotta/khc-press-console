@@ -34,13 +34,13 @@ the Markdown.
 
 ### Press firmware
 
-- [No change to the firmware builds. | New or changed KHC build: its name ("KHC primer-learn patch for Evo (from Mark 7 FW 19)"), which press,
+- [No change to the firmware builds. | New or changed KHC build: its name ("KHC Evo firmware 200 (from Mark 7 FW 19)"), which press,
   what it changes, whether it has run on a press. For the Primer Orientation fix: calibrate after every connect with
   an empty shell plate; the sensor goes in console port 2, never on a 1050/1100; re-test a sensor on a Revo.]
 
 ### Tested
 
-- Simulators: [press models / firmware builds run in the press simulators]
+- Simulators: [press models run in the press simulators]
 - Real hardware: [Raspberry Pi 4 / Pi 5, screen, press model and firmware, what was run — or "not yet run on real
   hardware"]
 

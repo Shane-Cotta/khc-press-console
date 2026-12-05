@@ -21,6 +21,8 @@ The home screen is where the console starts. **STOP** is on the right, as on eve
 
 - **Press not connected**
 - **Connecting to the press…**
+- **No signal from the press: switch it off for 10 seconds, then on**: the press controller sends nothing at all
+  ([Troubleshooting](troubleshooting.md#connecting-to-the-press))
 - **Identifying the press…**
 - the press model and firmware once it is connected, or a fault the press reported.
 

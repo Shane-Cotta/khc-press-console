@@ -17,7 +17,9 @@ The console names the presses this way: **Evo** is Mark 7's Apex 10 Evolution, *
 
 Until the press has identified itself and its settings are restored, the other tabs show why they are not ready
 ("Connecting to the press…", "Waiting for the press to identify itself…", "Restoring your settings on the press…").
-The Settings tab stays usable. If the connection failed, the tabs show the reason and a **CONNECT** button.
+The Settings tab stays usable. If the connection failed, the tabs show the reason and a **CONNECT** button. When the
+press sends nothing at all, its **CONNECTION** section says **NO SIGNAL FROM THE PRESS**: switch the press console off,
+wait 10 seconds, and switch it on again ([Troubleshooting](troubleshooting.md#connecting-to-the-press)).
 
 ## The status bar
 
@@ -129,8 +131,8 @@ The console supports Mark 7's drives for the Dillon 650 and 750 (**650/750 PRO**
 reports itself as a 650 model) and for the Dillon 1050 and 1100 (**1050/1100 PRO**, **X** and **LTE**).
 
 > [!CAUTION]
-> **None of these has been run with KHC Press Console yet.** The support comes from Mark 7's manuals and from reading
-> their firmware. Run your first sessions with an empty shell plate, and keep the power switch within reach.
+> **None of these has been run with KHC Press Console yet.** Run your first sessions with an empty shell plate, and
+> keep the power switch within reach.
 
 - On a 650/750, change **PRIMER DEPTH** one step at a time and check seated primers with SINGLE before you RUN.
 - On a 1050/1100, **remove the Dillon ratchet before you JOG**.

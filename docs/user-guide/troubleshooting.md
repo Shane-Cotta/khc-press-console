@@ -18,10 +18,17 @@ shows an error and **CONNECT**.
 | A notice says the console cannot choose the press port | Several USB-serial adapters are plugged in | Unplug the other adapters: connect **one press** only. Try another USB port of the Pi. |
 | You tapped **NOT NOW** on the **Press detected** question | Nothing is wrong | Tap **PRESS** on the home screen, then **ACCEPT**. |
 | **Connection reset** keeps coming back | A bad cable or a weak power supply | Change the cable; check the Pi's power supply. Calibrate again after each reconnection. |
+| **NO SIGNAL FROM THE PRESS** on the press screen, or **No signal from the press** on the home screen | The press controller is stuck and sends nothing at all. It happens after the console lost the press while connected: the Raspberry Pi lost power or restarted, or the USB cable came out. Some press controllers then stay stuck until they are switched off. | **Switch the press console off, wait 10 seconds, and switch it on again.** The console then connects by itself; if it shows **Press detected**, tap **RECONNECT**. Calibrate before you run. |
+| **The console lost the press last time** on **Press detected**, ACCEPT or the press screen | The Raspberry Pi lost power, restarted or was unplugged, or the USB cable came out, while a press was connected | Connect as usual. If the press does not answer, switch the press console off for 10 seconds and on again. To avoid it, tap **TURN OFF** before you switch the Pi off. |
 | **Identifying the press…** never ends, or a fault shows in the status line | The press controller is stuck | Switch the press console off and on, then connect again. For a motor USB or oscillator fault, check the ClearPath motor's USB cable and see your press manual. |
-| PRESS opens the terms of use or the LICENSE screen | The terms are not accepted yet, or there is no trial or license | Accept the terms; start the trial or activate a license ([The trial and your license](license.md)). |
+| PRESS opens the terms of use or the LICENSE screen | The terms are not accepted yet (or an update changed them), or there is no trial or license | Accept the terms; start the trial or activate a license ([The trial and your license](license.md)). |
 | Only the **Settings** tab, and RUN dimmed | The press runs firmware the console does not recognise | See [STOP-only mode](press-tabs.md#stop-only-mode). |
 | **DO NOT OPERATE THE PRESS** instead of the home screen | A flash was interrupted | See [DO NOT OPERATE](firmware.md#do-not-operate). |
+
+![NO SIGNAL FROM THE PRESS in the press screen's CONNECTION section: switch the press off, wait 10 seconds, and switch it on again](../images/screen-press-silent.png)
+
+While it waits, the console restarts the press controller and tries again every 12 seconds by itself. A stuck
+controller needs the press console's power switch: only switching it off clears it.
 
 ## Running the press
 
@@ -52,7 +59,7 @@ shows an error and **CONNECT**.
 | Symptom | What to do |
 |---|---|
 | Black screen | The HDMI cable must be in the Pi's **first HDMI port** (HDMI0, next to the USB-C power input). Power the screen from **its own 5 V supply**, and switch it on **before** the Pi. |
-| A red light only on the Pi, or a Pi that restarts by itself | Too little power: use a proper Raspberry Pi power supply. |
+| A red light only on the Pi, a Pi that restarts by itself, or the **Power supply too weak** alert | Too little power: use the official Raspberry Pi power supply for your model (Pi 5: 27 W, 5 V 5 A; Pi 4: 15 W, 5.1 V 3 A), and power the screen from its own supply. A weaker supply can also make the touch screen and the press connection drop out together. |
 | The picture comes only sometimes after a cold start | A technician can make the console remember the screen's identification: see `PRESS-CONSOLE.txt` on the card's boot partition ("If the screen or sound misbehaves"). |
 | Not even the boot animation appears | The card may be badly written: write it again and let Imager verify it, or try another card ([Installing](install.md)). |
 
@@ -127,6 +134,8 @@ recent alerts.
   Linux partition, so usually a technician's help).
 - The file holds **no Wi-Fi password** and no other secret: the console leaves out its Wi-Fi settings and blanks
   anything in the logs that looks like a password.
+- It holds **no press firmware**. It lists the firmware backups the console keeps (their names and checksums), not
+  their contents.
 
 ### Send a diagnostic report
 
@@ -143,6 +152,12 @@ company and first name), and tap **SEND**. STOP and the run column keep working 
 
 - The logs go with the report privately: only KHC reads them. They hold no Wi-Fi password or network name, no license
   number and no other secret, and errors keep only where they happened, never their messages.
+- **The press firmware backup goes only if you switch it on.** When the console keeps a backup of press firmware it
+  did not recognise ("Not identified" on the FIRMWARE screen), the form shows a check box, **Include the press
+  firmware backup**, with the number of files. It is off every time the form opens. Tick it to send KHC a copy of
+  that backup with the report, so we can add support for your press's firmware. The copy is kept private with the
+  logs for 180 days and is never published; only KHC reads it. Leave it unticked and no firmware is sent. A backup
+  the console recognised is never sent: we already have that firmware.
 - When it is done, the console shows the ticket number, for example **Ticket KHC-20261002-7F3K sent: GitHub issue
   #42.** On a console without a license it shows **Received (ticket …). We'll review it.**: KHC reads it first and
   then publishes it. Give the ticket number if you write to us about it.
@@ -155,8 +170,9 @@ Operators never need these.
 
 - **`PRESS-CONSOLE.txt`** on the card's boot partition (readable from any computer) describes the card: what runs at
   start-up and the screen and sound settings.
-- The console has a **read-only diagnostic view** for support sessions. A technician opens it; it never sends anything
-  to the press.
+- The console has a **diagnostic view** for support sessions. A technician opens it. It sends the press no command.
+  While it is on, the console sends one check message when the press controller has been silent for 2 seconds, to
+  learn whether the controller still listens; the press does not act on it.
 - If a number pad titled **Technician: debug and demo mode** appears by accident, tap **CANCEL** (or wait a minute: it
   closes by itself). It changes nothing on the press, and STOP keeps working while it is open.
 - If a **DEMO — NO PRESS CONNECTED** banner shows, the console is simulating a press: nothing on the screen comes from

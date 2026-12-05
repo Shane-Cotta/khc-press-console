@@ -74,18 +74,22 @@ soon as you can.
 > with the guard open:** JOG UP and JOG DOWN, CLEAR SHELL PLATE, CLEAR CASE (the swage sensor alert's button) and the
 > die-setup moves, on the models that have them.
 
-This is how the press firmware works, with Mark 7's app as well. The guard alert and the Sensors tab's **?** notes
+This is how the press works, with Mark 7's app as well. The guard alert and the Sensors tab's **?** notes
 name the moves your press has. Keep your hands out of the press whenever it is powered, guard open or not.
 
 ## Notes on particular sensors
 
 - **Primer Orientation** (Evo and Revo models): learned during calibration; its checks run only once it has been
   learned. With Mark 7's firmware a calibration learns it only if it sees the sensor change state, and every restart
-  of the press (every connection) forgets it. The KHC primer-learn patch learns it at every calibration
+  of the press (every connection) forgets it. The KHC patch (firmware 200) learns it at every calibration
   ([below](#the-khc-primer-orientation-sensor)).
 - **Decap sensor** (DecapSense™): plug it in **before** the console connects: the press looks for it only when it
   starts, and every connection restarts it. The press remembers a decap sensor it has seen, so if you unplug one,
-  plug it back in or bypass it (otherwise the **Decap sensor dirty** alert stops the press).
+  plug it back in or bypass it (otherwise the **Decap sensor dirty** alert stops the press). With the KHC patch
+  (firmware 200) there is no start-up test: the **Decap sensor** button alone decides, so bypass it when none is
+  fitted ([The decap sensor fix](firmware.md#the-decap-sensor-fix-all-five)). After a "no ejected primer" stop on the
+  KHC patch the shell plate has already indexed on the Evo and Revo (on the 1050/1100 it may have: check both
+  stations): **remove the case one station past the decap station before RUN.**
 - **Powder check** (PowderCheck™) and **Powder Measure** on the Evo and Revo models: bypass them if they are not
   fitted. An unfitted one is likely to stop runs with a **Sensor malfunction** or **Powder check** alert.
 - **Powder check on the 650/750 PRO and 1050/1100 PRO and X:** the press tests the optical powder check at every
@@ -93,9 +97,9 @@ name the moves your press has. Keep your hands out of the press whenever it is p
   (port 7) until the next connection, and with nothing on port 7 nothing is checked and there is no alarm. Connect
   with the press at home and the beam clear, then check: a deliberately empty case must raise a **Powder check**
   alert. On a 1050/1100 the button shows **PORTS 4 + 7**.
-- **Powder check on the 650/750 X and 1050/1100 LTE:** not verified for their firmware. Bypass it if it is not
+- **Powder check on the 650/750 X and 1050/1100 LTE:** not verified on these presses. Bypass it if it is not
   fitted; if it is, check it with an empty case after connecting.
-- **Powder check 2** (the Duals): the analysed firmware does not store this setting, so the switch has no effect.
+- **Powder check 2** (the Duals): the press does not keep this setting, so the switch has no effect.
 - **650/750 and 1050/1100:** these presses have no Primer Orientation sensor, and the console shows none. Their Powder
   Measure input is always kept bypassed.
 
@@ -103,8 +107,8 @@ name the moves your press has. Keep your hands out of the press whenever it is p
 
 A KHC (or other replacement) Primer Orientation sensor checks that a case is present and its primer seated at the
 priming station, like Mark 7's. Mark 7's firmware uses it only after a calibration that sees it change state, which a
-replacement sensor may never do, so it can be silently ignored after every restart. Use it with the **KHC
-primer-learn patch** for your press (Evo or Revo): the press then learns the sensor at every CALIBRATE
+replacement sensor may never do, so it can be silently ignored after every restart. Use it with the **KHC patch
+(firmware 200)** for your press (Evo or Revo): the press then learns the sensor at every CALIBRATE
 ([Press firmware](firmware.md#the-khc-primer-learn-patch-the-primer-orientation-fix)).
 
 1. With the press console switched off, **fit the sensor in console port 2** (Evo and Revo).
@@ -121,7 +125,7 @@ primer-learn patch** for your press (Evo or Revo): the press then learns the sen
 > - **Revo:** its index check runs at other points of the stroke than the Evo's, so a sensor set up on an Evo must be
 >   tested again on the Revo: dummy rounds with seated primers (no index alarm), then pull a primer (the press must
 >   stop).
-> - **The KHC patch has not been validated on a press yet.** Use dummy rounds only until you have checked that the
->   press stops when a primer is pulled.
+> - **The KHC patch (firmware 200) has not been validated on a press yet** (the older FW 20 and FW 31 builds have).
+>   With any KHC build, use dummy rounds only until you have checked that the press stops when a primer is pulled.
 
 What each alert means: [Alerts](alerts.md).

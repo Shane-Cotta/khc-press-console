@@ -46,7 +46,7 @@ Pulling the Raspberry Pi's plug does **not** stop the press. Only the press cons
   console resets the press controller through the USB cable (which stops the motor) and shows **STOP NOT CONFIRMED**
   with "Switch off the console power now". Do it.
 - **The press can stop answering while its motor moves.** When the motor reports a fault as RUN, SINGLE CYCLE or END
-  CYCLE starts, the press firmware can keep stepping the motor in a loop that answers nothing: not STOP, and not the
+  CYCLE starts, the press can keep stepping the motor and answer nothing: not STOP, and not the
   Remote Stop. If the guard is opened during it, the run can even start with the guard open.
 - The console watches for this. Any RUN, SINGLE, END CYCLE or STOP that the press does not answer within about a
   second gets the controller reset and the CRITICAL alert **PRESS NOT ANSWERING**. If the press moves after it
@@ -119,7 +119,7 @@ See [Foot pedal](docs/user-guide/foot-pedal.md).
 - You do not need to change your press firmware to use KHC Press Console.
 - **No firmware image is released.** The console reads a backup of your press's own firmware before every flash of a
   press it has identified (a recovery flash of an unknown press reads none). It
-  makes the KHC primer-learn patch on the console, from that backup. **RESTORE BACKUP** puts your press's own firmware
+  makes the KHC patch (firmware 200) on the console, from that backup. **RESTORE BACKUP** puts your press's own firmware
   back.
 - **Each firmware image is for its own press model only.** All Mark 7 presses speak the same language to the console,
   so nothing on the press tells you when it runs another model's firmware: the sensor inputs and the motion and torque
@@ -129,11 +129,13 @@ See [Foot pedal](docs/user-guide/foot-pedal.md).
   will not connect until the press is flashed again. Do not run a press in that state.
 
 > [!WARNING]
-> **The KHC primer-learn patch is unofficial and has not been validated on a press.** The first test of a KHC build on
-> a Revo ran an empty plate one index before it stopped, where Mark 7's own firmware stops before the tool head moves.
-> Until that is resolved:
+> **The KHC patch (firmware 200) is unofficial and has not run on a press.** The older KHC primer-learn builds (Evo
+> FW 20, Revo FW 31) are unofficial too, but have been verified on a real Evo and a real Revo (October 2026): with
+> seated primers no index alarm, and with a primer pulled the press stopped. (An earlier test of the Revo build had run
+> an empty plate one index before it stopped; the later full test passed.)
+> With any KHC build, and with firmware 200 until it has been verified the same way:
 >
-> - use a KHC build with **dummy rounds only**, and pull a primer to check that the press stops before you load;
+> - start with **dummy rounds only**, and pull a primer to check that the press stops before you load;
 > - check that **Primer Orientation** is switched on (green, ACTIVE) on the Sensors tab; with no sensor fitted,
 >   keep it bypassed;
 > - calibrate after every connection, with an empty shell plate;
@@ -161,8 +163,7 @@ See [Software updates](docs/user-guide/software-updates.md).
 
 KHC Press Console supports Mark 7's drives for the Dillon 650 and 750 (the **650/750 PRO** and **650/750 X**; we
 believe a 750 drive reports itself as a 650 model) and for the Dillon 1050 and 1100 (the **1050/1100 PRO**, **X** and
-**LTE**). **None of these has been run with KHC Press Console yet.** The support comes from Mark 7's manuals and from
-reading their firmware.
+**LTE**). **None of these has been run with KHC Press Console yet.**
 
 - On a 650/750, the Setup tab's **PRIMER DEPTH** sets how deep primers are seated (0 is the deepest). Change it one
   step at a time, and check seated primers with SINGLE CYCLE before you RUN.
@@ -173,13 +174,13 @@ reading their firmware.
 
 ## Not yet verified on real hardware
 
-At the time of this BETA, KHC Press Console has been developed and tested against press simulators (a model of every
-press build, and Mark 7's real firmware running in a microcontroller simulator), and has been used on a real **Apex
-10 Evolution** and a real **Revolution**: connecting, calibrating and running, and backing up and flashing the press
-firmware, with Mark 7's firmware and with the KHC builds. That is use, not validation. These have **not yet been
-verified**:
+At the time of this BETA, KHC Press Console has been developed and tested against press simulators, and has been
+used on a real **Apex 10 Evolution** and a real **Revolution**: connecting, calibrating and running, and backing up and flashing the press
+firmware, with Mark 7's firmware and with the KHC builds. That is use, not validation, except for the older KHC
+primer-learn builds (Evo FW 20, Revo FW 31), which have been verified on those two presses with seated and pulled
+primers. These have **not yet been verified**:
 
-- **The KHC primer-learn patch** for the Evo and the Revo: its first press test is still open (the warning above).
+- **The KHC patch (firmware 200)** for every press it exists for: it has not run on a press yet (the warning above).
 - **The 650/750 and the 1050/1100** with KHC Press Console, at all.
 - **Every Raspberry Pi 4 and 5 variant:** the screen, the touch panel, sound over HDMI, Wi-Fi and the boot time have
   been tried on the owner's units only.
