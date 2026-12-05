@@ -1460,7 +1460,7 @@ within reach whenever the press is powered.</p>
   console resets the press controller through the USB cable (which stops the motor) and shows <strong>STOP NOT CONFIRMED</strong>
   with "Switch off the console power now". Do it.</li>
 <li><strong>The press can stop answering while its motor moves.</strong> When the motor reports a fault as RUN, SINGLE CYCLE or END
-  CYCLE starts, the press firmware can keep stepping the motor in a loop that answers nothing: not STOP, and not the
+  CYCLE starts, the press can keep stepping the motor and answer nothing: not STOP, and not the
   Remote Stop. If the guard is opened during it, the run can even start with the guard open.</li>
 <li>The console watches for this. Any RUN, SINGLE, END CYCLE or STOP that the press does not answer within about a
   second gets the controller reset and the CRITICAL alert <strong>PRESS NOT ANSWERING</strong>. If the press moves after it
@@ -1574,8 +1574,7 @@ from it.</p>
 <h2 id="650750-and-10501100-presses">650/750 and 1050/1100 presses<a class="headerlink" href="#650750-and-10501100-presses" title="Permanent link">¶</a></h2>
 <p>KHC Press Console supports Mark 7's drives for the Dillon 650 and 750 (the <strong>650/750 PRO</strong> and <strong>650/750 X</strong>; we
 believe a 750 drive reports itself as a 650 model) and for the Dillon 1050 and 1100 (the <strong>1050/1100 PRO</strong>, <strong>X</strong> and
-<strong>LTE</strong>). <strong>None of these has been run with KHC Press Console yet.</strong> The support comes from Mark 7's manuals and from
-reading their firmware.</p>
+<strong>LTE</strong>). <strong>None of these has been run with KHC Press Console yet.</strong></p>
 <ul>
 <li>On a 650/750, the Setup tab's <strong>PRIMER DEPTH</strong> sets how deep primers are seated (0 is the deepest). Change it one
   step at a time, and check seated primers with SINGLE CYCLE before you RUN.</li>
@@ -1585,9 +1584,8 @@ reading their firmware.</p>
   would read the sensor as a swage switch.</li>
 </ul>
 <h2 id="not-yet-verified-on-real-hardware">Not yet verified on real hardware<a class="headerlink" href="#not-yet-verified-on-real-hardware" title="Permanent link">¶</a></h2>
-<p>At the time of this BETA, KHC Press Console has been developed and tested against press simulators (a model of every
-press build, and Mark 7's real firmware running in a microcontroller simulator), and has been used on a real <strong>Apex
-10 Evolution</strong> and a real <strong>Revolution</strong>: connecting, calibrating and running, and backing up and flashing the press
+<p>At the time of this BETA, KHC Press Console has been developed and tested against press simulators, and has been
+used on a real <strong>Apex 10 Evolution</strong> and a real <strong>Revolution</strong>: connecting, calibrating and running, and backing up and flashing the press
 firmware, with Mark 7's firmware and with the KHC builds. That is use, not validation, except for the older KHC
 primer-learn builds (Evo FW 20, Revo FW 31), which have been verified on those two presses with seated and pulled
 primers. These have <strong>not yet been verified</strong>:</p>
