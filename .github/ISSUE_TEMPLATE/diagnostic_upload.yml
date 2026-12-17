@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **You normally do not fill this in.** When a technician sends a **diagnostic upload** from a console, the
+        **You normally do not fill this in.** When someone sends a **diagnostic upload** from a console, the
         KHC diagnostics service opens an issue in this format by itself and the console shows its ticket number.
         Use this form only if the console showed a ticket number but no issue appeared, or to follow up a ticket.
 

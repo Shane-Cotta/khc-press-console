@@ -139,9 +139,10 @@ recent alerts.
 
 ### Send a diagnostic report
 
-When the console is connected to the internet (Wi-Fi or Ethernet), a technician can send a report straight from it,
-with its logs. They open **DIAGNOSTIC UPLOAD**, type a short description of what happened (and, if you like, your
-company and first name), and tap **SEND**. STOP and the run column keep working meanwhile.
+When the console is connected to the internet (Wi-Fi or Ethernet), you can send a report straight from it, with its
+logs. On the home screen tap **CONSOLE SETTINGS**, then **DIAGNOSTIC UPLOAD**. Type a short description of what
+happened (and, if you like, your company and first name), and tap **SEND**. STOP and the run column keep working
+meanwhile.
 
 > [!IMPORTANT]
 > **The description and the diagnostic summary are published on GitHub as a public issue.** The summary holds the
@@ -163,6 +164,22 @@ company and first name), and tap **SEND**. STOP and the run column keep working 
   then publishes it. Give the ticket number if you write to us about it.
 - A console can send a few reports a day. If it says it is not connected to the internet, connect it (**CONSOLE
   SETTINGS → WI-FI**) and tap **TRY AGAIN**.
+
+### Verbose logs
+
+If a problem comes and goes, switch on **Verbose logs** before you try to make it happen again: on the home screen
+tap **CONSOLE SETTINGS**, then **Verbose logs**. For the next 24 hours the console also records every message it
+exchanges with the press, so a report sent afterwards shows exactly what happened.
+
+![Console settings with Verbose logs on: the line beside the switch says until when](../images/screen-settings-verbose.png)
+
+- The line beside the switch says until when it is on, for example "On until Thu 14:05. Then it switches off by
+  itself." It stays on if the console is restarted, and you can switch it off sooner.
+- It changes nothing on the press and nothing else on the screen. It needs no internet connection.
+- After the problem happened, use **SAVE LOGS** or **DIAGNOSTIC UPLOAD** as usual. The detailed records are in the
+  same logs, with the same things left out (no Wi-Fi name or password, no license number).
+- The console keeps a limited amount of logs. With verbose logs on, that is about five hours of the press running,
+  so send the report soon after the problem.
 
 ## For technicians
 

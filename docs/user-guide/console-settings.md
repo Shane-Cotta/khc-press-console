@@ -2,9 +2,10 @@
 
 **CONSOLE SETTINGS** on the home screen holds the settings of the console itself, not of the press: the touch screen,
 the screen rotation and the sound. Its bottom row opens **FOOT PEDAL**, **SETTINGS FILE**, **CONSOLE PORTS**,
-**WI-FI** and **LICENSE**, and has **SAVE LOGS**.
+**WI-FI** and **LICENSE**. The row above it is for support: **SAVE LOGS**, **DIAGNOSTIC UPLOAD** and **Verbose
+logs**.
 
-![Console settings: touch screen, screen rotation and sound, with FOOT PEDAL, SETTINGS FILE, CONSOLE PORTS, WI-FI, LICENSE and SAVE LOGS along the bottom](../images/screen-settings.png)
+![Console settings: touch screen, screen rotation and sound; the support row with SAVE LOGS, DIAGNOSTIC UPLOAD and Verbose logs; FOOT PEDAL, SETTINGS FILE, CONSOLE PORTS, WI-FI and LICENSE along the bottom](../images/screen-settings.png)
 
 These settings are kept on the console and survive software updates.
 
@@ -77,10 +78,16 @@ tap **TURN OFF** on the home screen, then switch the Pi on again.
   the foot pedal. Remote Stop, Machine Guard and Index torque (TorqueSense™) are switched ACTIVE at the next
   connection anyway.
 
-## Save logs
+## Support: save logs, diagnostic upload, verbose logs
 
-**SAVE LOGS** saves the console's logs in one file for a bug report: see
-[Reporting a problem](troubleshooting.md#reporting-a-problem).
+- **SAVE LOGS** saves the console's logs in one file for a bug report: see
+  [Reporting a problem](troubleshooting.md#reporting-a-problem).
+- **DIAGNOSTIC UPLOAD** sends a report with the logs straight to KHC when the console is online: see
+  [Send a diagnostic report](troubleshooting.md#send-a-diagnostic-report).
+- **Verbose logs** makes the logs more detailed for 24 hours: see
+  [Verbose logs](troubleshooting.md#verbose-logs).
+
+The support row cannot be used while a touch setting is on trial.
 
 ## The other buttons
 
